@@ -1,0 +1,146 @@
+/* ==========================================
+   ACCESSIBILITY UTILITIES (WCAG 2.2 AA)
+   ========================================== */
+
+/* Screen Reader Only - SR Only */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* Screen Reader Only Focusable - Shows on focus for keyboard users */
+.sr-only-focusable:focus,
+.sr-only-focusable:active {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+}
+
+/* Skip to Content Link */
+.skip-link {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    z-index: var(--z-modal);
+    padding: var(--space-4) var(--space-6);
+    background-color: var(--color-primary-dark);
+    color: var(--color-white);
+    font-weight: var(--font-weight-semibold);
+    text-decoration: none;
+    border-radius: 0 0 var(--radius-md) 0;
+    transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+    top: 0;
+    outline: 2px solid var(--color-accent-gold);
+    outline-offset: 2px;
+}
+
+/* Focus Visible - Enhanced Focus Indicators */
+:focus-visible {
+    outline: 2px solid var(--color-accent-gold);
+    outline-offset: 3px;
+    border-radius: var(--radius-sm);
+}
+
+/* Focus styles for interactive elements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--color-accent-gold);
+    outline-offset: 2px;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    :focus-visible {
+        outline-width: 3px;
+        outline-offset: 4px;
+    }
+}
+
+/* Reduced Motion - Disable animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    /* Keep essential animations visible but minimal */
+    .hero__slider,
+    .school-logos__row {
+        animation: none !important;
+    }
+}
+
+/* Keyboard Navigation - Show focus ring only for keyboard users */
+.js-focus-visible :focus:not(.focus-visible) {
+    outline: none;
+}
+
+/* ARIA Live Region - Polite announcements for screen readers */
+.aria-live-polite {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* High Visibility Focus for critical actions */
+.focus-high-visibility:focus-visible {
+    outline: 3px solid var(--color-accent-gold);
+    outline-offset: 4px;
+    box-shadow: 0 0 0 6px rgba(212, 175, 106, 0.2);
+}
+
+/* Touch Target Size - Ensure minimum 44x44px for WCAG compliance */
+.touch-target {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Color Contrast - Ensure text readability */
+.high-contrast-text {
+    color: var(--color-text-primary);
+    background-color: var(--color-white);
+}
+
+.high-contrast-text-inverse {
+    color: var(--color-white);
+    background-color: var(--color-primary-dark);
+}
+
+/* Accessible hiding - Visually hidden but available to screen readers */
+.visually-hidden {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}

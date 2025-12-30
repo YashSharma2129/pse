@@ -1,0 +1,187 @@
+.school-cards {
+    background-color: var(--color-bg-light);
+    padding: var(--space-20) 0;
+}
+
+.school-cards__container {
+    position: relative;
+}
+
+/* Grid Layout - Desktop */
+.school-cards__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE/Edge */
+}
+
+.school-cards__grid::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+/* Individual School Card */
+.school-card {
+    position: relative;
+    scroll-snap-align: center;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    cursor: pointer;
+    transition: transform var(--transition-base);
+    box-shadow: var(--shadow-md);
+}
+
+.school-card:hover,
+.school-card:focus-within {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+/* Card Image */
+.school-card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.school-card:hover .school-card__image,
+.school-card:focus-within .school-card__image {
+    transform: scale(1.05);
+}
+
+/* Card Overlay */
+.school-card__overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: var(--space-6);
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.9) 0%,
+            rgba(0, 0, 0, 0.7) 50%,
+            transparent 100%);
+    color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    transition: background var(--transition-base);
+}
+
+.school-card:hover .school-card__overlay,
+.school-card:focus-within .school-card__overlay {
+    background: linear-gradient(to top,
+            rgba(45, 27, 78, 0.95) 0%,
+            rgba(45, 27, 78, 0.8) 50%,
+            transparent 100%);
+}
+
+/* Card Title */
+.school-card__title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+    color: var(--color-white);
+    margin-bottom: var(--space-2);
+}
+
+/* Card Description */
+.school-card__description {
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-normal);
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+}
+
+/* Pagination Dots - Mobile */
+.school-cards__dots {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-3);
+    margin-top: var(--space-8);
+}
+
+.school-cards__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-gray-300);
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-base);
+    padding: 0;
+    min-width: auto;
+    min-height: auto;
+}
+
+.school-cards__dot:hover,
+.school-cards__dot:focus {
+    background-color: var(--color-primary-purple);
+    transform: scale(1.2);
+}
+
+.school-cards__dot--active {
+    background-color: var(--color-primary-dark);
+    width: 30px;
+    border-radius: 5px;
+}
+
+/* Responsive - Desktop Grid */
+@media (min-width: 768px) {
+    .school-cards__grid {
+        grid-template-columns: repeat(2, 1fr);
+        overflow-x: visible;
+        scroll-snap-type: none;
+    }
+
+    .school-card {
+        aspect-ratio: 3 / 4;
+    }
+
+    .school-card__title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .school-card__description {
+        font-size: var(--font-size-base);
+    }
+
+    /* Hide dots on desktop */
+    .school-cards__dots {
+        display: none;
+    }
+}
+
+@media (min-width: 1024px) {
+    .school-cards__grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-8);
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+
+    .school-card,
+    .school-card__image {
+        transition: none;
+    }
+
+    .school-card:hover,
+    .school-card:focus-within {
+        transform: none;
+    }
+
+    .school-card:hover .school-card__image,
+    .school-card:focus-within .school-card__image {
+        transform: none;
+    }
+}

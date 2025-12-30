@@ -1,0 +1,1212 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+:hover {
+    transition: all .4s;
+    -moz-transition: all .4s;
+    -webkit-transition: all .4s;
+    -o-transition: all .4s;
+}
+
+@font-face {
+    font-family: 'museo_sans500';
+    src: url('../fonts/fontspring-demo-museosans_500.woff2') format('woff2'), url('../fonts/fontspring-demo-museosans_500.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'museo_sans700';
+    src: url('../fonts/fontspring-demo-museosans_700.woff2') format('woff2'), url('../fonts/fontspring-demo-museosans_700.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'museo_sans900';
+    src: url('../fonts/fontspring-demo-museosans_900.woff2') format('woff2'), url('../fonts/fontspring-demo-museosans_900.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'museo_sans300';
+    src: url('../fonts/fontspring-demo-museosans_300.woff2') format('woff2'), url('../fonts/sfontspring-demo-museosans_300.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {}
+
+p {
+    font-family: "Open Sans", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/*** Header css Start ***/
+
+header {
+    padding: 30px 0;
+    transition: all .9s;
+    -moz-transition: all .9s;
+    -webkit-transition: all .9s;
+    -o-transition: all .9s;
+    position: relative;
+    height: auto;
+    width: 100%;
+    background: #fff;
+    min-height: 90px;
+}
+
+.fixed {
+    background: linear-gradient(89.72deg, #000E38 0.22%, #3F186A 52.52%);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: all .9s;
+    -moz-transition: all .9s;
+    -webkit-transition: all .9s;
+    -o-transition: all .9s;
+    box-shadow: 2px 10px 28px rgba(0, 0, 0, 0.2);
+}
+
+.top-flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.top-left {
+    width: auto;
+    height: auto;
+    margin: 0px 0 0 0;
+    position: relative;
+}
+
+.top-left img {
+    max-width: 235px;
+    position: absolute;
+    left: -17px;
+    z-index: 99;
+    top: -40px;
+}
+
+.top-right {
+    width: auto;
+    height: auto;
+    margin: 2px 0 0 0;
+}
+
+.top-right a {
+    border: 2px solid #3F186A;
+    padding: 15px 20px 15px 0;
+    color: #101145;
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.top-right a span {
+    display: inline-block;
+    background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+    padding: 15px 15px;
+    margin: 0 10px 0 0;
+}
+
+.top-right a:hover {
+    background: #3F186A;
+    color: #fff;
+}
+
+.container-fluid {
+    max-width: 1800px;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    padding: 0px 0;
+    background: linear-gradient(89.72deg, #000E38 0.22%, #3F186A 52.52%);
+    position: relative;
+    height: 720px;
+    margin: 0 0 0 0;
+}
+
+.banner-flx {
+    display: flex;
+    position: relative;
+    flex-wrap: wrap;
+}
+
+.banner-text {
+    width: 34%;
+    height: auto;
+    padding: 190px 0 0 0;
+}
+
+.banner-text h1 {
+    color: #E9C79F;
+    font-size: 36px;
+    font-family: 'museo_sans700';
+    margin: 0;
+    text-align: center;
+}
+
+.banner-text h1 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.banner-text h2 {
+    color: #E9C79F;
+    font-size: 50px;
+    font-family: 'museo_sans700';
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+.banner-text h2 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.banner-text h4 {
+    color: #E9C79F;
+    font-size: 30px;
+    font-family: 'museo_sans300';
+    font-weight: 300;
+    text-align: center;
+}
+
+.banerBox {
+    width: 80%;
+    height: auto;
+    padding: 30px 20px;
+    background: linear-gradient(180deg, #FFCC81 -43.71%, #E9C79F 118.98%);
+    border-radius: 60px;
+    min-height: 100px;
+    display: flex;
+    margin: 30px auto 0;
+    justify-content: space-between;
+    position: relative;
+    text-align: center;
+}
+
+.banerBox:before {
+    content: "";
+    border: 1.33px solid #00000021;
+    width: 97%;
+    height: 90%;
+    position: absolute;
+    left: 7px;
+    top: 7px;
+    border-radius: 60px;
+}
+
+.banerBox1 {
+    width: 49%;
+    text-align: right;
+}
+
+.banerBox2 {
+    width: 49%;
+    text-align: left;
+}
+
+.banerBox1 h5 {
+    color: #3F186A;
+    font-size: 22px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+}
+
+.banerBox1 p {
+    color: #000E38;
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.line {
+    width: 1px;
+    height: 64px;
+    background: #000E38;
+    margin: 0 10px;
+}
+
+.banner-slide {
+    width: 40%;
+    height: 720px;
+    display: flex;
+    overflow: hidden;
+}
+
+.banner-slide-1 {
+    width: 33.33%;
+    display: inline-block;
+    vertical-align: top;
+    animation: marqueeTop 20s linear infinite;
+    padding: 0 20px;
+}
+
+.banner-slide-2 {
+    width: 33.33%;
+    display: inline-block;
+    vertical-align: top;
+    animation: marqueeBottom 20s linear infinite;
+    padding: 0 20px;
+}
+
+.bn-sl {
+    width: 100%;
+    height: auto;
+    margin: 0 0 30px 0;
+}
+
+.bn-sl img {
+    width: 100%;
+    height: auto;
+}
+
+@keyframes marqueeTop {
+    0% {
+        -webkit-transform: translate3d(0, 0, 0);
+        transform: translate3d(0, 0, 0);
+    }
+    100% {
+        -webkit-transform: translate3d(0, -400%, 0);
+        transform: translate3d(0, -400%, 0);
+    }
+}
+
+@keyframes marqueeBottom {
+    0% {
+        -webkit-transform: translate3d(0, -400%, 0);
+        transform: translate3d(0, -400%, 0);
+    }
+    100% {
+        -webkit-transform: translate3d(0, 0, 0);
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+.frm {
+    position: absolute;
+    right: 12px;
+    top: 109px;
+    max-width: 410px;
+    background-color: rgb(51, 21, 88);
+    border-radius: 10px;
+    padding: 24px 25px 0;
+    backdrop-filter: blur(25px);
+    width: 100%;
+    height: auto;
+}
+
+.frm h4 {
+    font-size: 26px;
+    color: #fff;
+    margin: 0 0 10px 0;
+    font-family: 'museo_sans500';
+    text-align: center;
+}
+
+.frm h4 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.frm iframe {
+    width: 100%;
+    height: 380px;
+}
+
+.inp {
+    width: 100%;
+    height: auto;
+    margin: 0 0 20px 0;
+}
+
+.inp input {
+    width: 100%;
+    height: auto;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.01);
+    padding: 10px 10px;
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.inp input::placeholder {
+    color: #fff;
+    opacity: 0.9;
+}
+
+.inp textarea {
+    width: 100%;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.01);
+    padding: 10px 10px;
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.inp input:focus,
+.inp textarea:focus {
+    outline: none;
+}
+
+.inp textarea::placeholder {
+    color: #fff;
+    opacity: 0.9;
+}
+
+.inp-btn {
+    width: auto;
+    height: auto;
+    margin: 30px 0 0 0;
+}
+
+.inp-btn button {
+    border: 2px solid #fff;
+    padding: 0px 40px 0px 0;
+    color: #fff;
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 5px;
+    text-transform: uppercase;
+    background: transparent;
+}
+
+.inp-btn button span {
+    display: inline-block;
+    background: #fff;
+    padding: 15px 15px;
+    margin: 0 30px 0 0;
+}
+
+.inp-btn button:hover {
+    background: #3F186A;
+    color: #fff;
+}
+
+.awardSection {
+    width: 100%;
+    height: auto;
+    padding: 80px 0;
+    position: relative;
+}
+
+.award-flx {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.heading h2 {
+    color: #3F186A;
+    font-size: 48px;
+    font-family: 'museo_sans700';
+    margin: 0 0 20px 0;
+}
+
+.heading h2 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.schoolLogo {
+    width: 100%;
+    height: 120px;
+    text-align: center;
+    /* border: 1px solid #E8E7E7; */
+    padding: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.schoolLogo img {
+    width: auto !important;
+    max-width: 90%;
+    max-height: 120px;
+}
+
+.participatingSection {
+    width: 100%;
+    height: auto;
+    padding: 0px 0 80px;
+    position: relative;
+}
+
+.participatingSection .container-fluid {
+    max-width: 100%;
+}
+
+.participatingSection .owl-carousel {
+    margin: 30px 0;
+}
+
+.eventSection {
+    width: 100%;
+    height: 800px;
+    position: relative;
+    overflow: hidden;
+}
+
+.bgImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.whychooseSection {
+    width: 100%;
+    height: auto;
+    padding: 80px 0;
+}
+
+.why-flx {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.why-full {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.why-pic {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.why-pic:before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(360deg, #000000 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.why-pic img {
+    width: 100%;
+    height: 100%;
+}
+
+.why-text {
+    padding: 0 15px;
+    position: absolute;
+    left: 0;
+    bottom: 20px;
+}
+
+.why-text h5 {
+    color: #fff;
+    font-size: 20px;
+    font-family: 'museo_sans700';
+    margin: 0 0 10px 0;
+}
+
+.why-text h5 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.why-text p {
+    color: #fff;
+    font-size: 18px;
+    margin: 0 0 0px 0;
+}
+
+.appointmentSection {
+    width: 100%;
+    height: auto;
+    position: relative;
+    background: url(../images/schdule-bg.webp) no-repeat;
+    background-size: 100% auto;
+    background-position: 100% 0;
+    padding: 180px 0;
+    min-height: 600px;
+}
+
+.appointmentInner {
+    width: 100%;
+    max-width: 40%;
+}
+
+.appointmentInner h5 {
+    color: #9B4DF0;
+    font-size: 32px;
+    font-family: "Open Sans", sans-serif;
+    margin: 0 0 10px 0;
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* .appointmentInner h3 
+{
+  color: #3F186A;
+  font-size: 64px;
+  font-family: 'museo_sans500';
+  margin: 0 0 10px 0;
+} */
+
+.appointmentInner h3 {
+    color: #3F186A;
+    font-size: 50px;
+    font-family: 'museo_sans500';
+    margin: 0 0 10px 0;
+}
+
+.appointmentInner h3 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.attractionSection {
+    width: 100%;
+    height: auto;
+    position: relative;
+    background: #EAD7FF url(../images/attraction-bg.webp) no-repeat;
+    background-size: cover;
+    padding: 50px 0;
+}
+
+.attraction-flx {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.attractionInner h4 {
+    color: #3F186A;
+    font-size: 48px;
+    font-family: 'museo_sans700';
+    margin: 0 0 10px 0;
+}
+
+.attractionInner h4 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.attractionInner h5 {
+    color: #000;
+    font-size: 36px;
+    margin: 0 0 10px 0;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+}
+
+.attractionInner p {
+    color: #000;
+    font-size: 20px;
+    margin: 0 0 20px 0;
+    font-weight: 400;
+}
+
+.attractionInner {
+    padding: 0 0 0 50px;
+    max-width: 80%;
+}
+
+.btns {
+    width: 100%;
+    height: auto;
+    margin: 20px auto 30px;
+    max-width: 550px;
+}
+
+.btns ul {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: inherit;
+    border-bottom: 0px solid #dee2e6;
+}
+
+.btns ul li {
+    background: #fff;
+    padding: 0px 0;
+    border: 1.36px solid #3F186A;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    border-radius: 5px;
+}
+
+.btns ul li a {
+    font-size: 18px;
+    text-decoration: none;
+    display: block;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 10px 0;
+    text-align: center;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    width: 100%;
+    border: none;
+    border: 0px solid transparent !important;
+    color: #3F186A;
+    text-decoration: none;
+}
+
+.btns ul li a.active {
+    background: #3F186A !important;
+    color: #fff !important;
+}
+
+.btns ul li:hover a {
+    background: #3F186A;
+    color: #fff;
+}
+
+.exhibitionSection {
+    width: 100%;
+    height: auto;
+    position: relative;
+    background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+    padding: 70px 0 0;
+}
+
+.exhibitionSection .heading h2 {
+    color: #fff;
+}
+
+.exhibitionInner {
+    width: 100%;
+    height: auto;
+    background: linear-gradient(59.05deg, #DDBFFF 0.39%, #EDDDFF 93.5%);
+    border-radius: 10px;
+    padding: 30px;
+    min-height: 330px;
+}
+
+.exhibitionInnerIcon {
+    width: 100%;
+    height: 80px;
+    margin: 0 0 20px 0;
+}
+
+.exhibitionInnerIcon img {
+    max-height: 80px;
+    width: auto !important;
+}
+
+.exhibitionInner h4 {
+    color: #3F186A;
+    font-size: 24px;
+    font-family: 'museo_sans700';
+    margin: 0 0 10px 0;
+}
+
+.exhibitionInner h4 span {
+    font-family: "Open Sans", sans-serif;
+}
+
+.exhibitionInner p {
+    color: #3F186A;
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    font-weight: 400;
+}
+
+.exhibitionSection .owl-carousel .owl-nav button.owl-next,
+.exhibitionSection .owl-carousel .owl-nav button.owl-prev {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+}
+
+.exhibitionSection .owl-theme .owl-nav {
+    position: absolute;
+    bottom: -110px;
+    left: 0;
+    right: 0;
+    width: 150px;
+    margin: 0px auto;
+}
+
+.exhibitionSection .owl-theme .owl-nav span {
+    color: #fff;
+    font-size: 40px;
+    line-height: 25px;
+}
+
+.exhibitionSection .owl-carousel .owl-nav button.owl-next:hover,
+.exhibitionSection .owl-carousel .owl-nav button.owl-prev:hover {
+    background: #fff;
+}
+
+.exhibitionSection .owl-carousel .owl-nav button.owl-next:hover span,
+.exhibitionSection .owl-carousel .owl-nav button.owl-prev:hover span {
+    color: #3F186A;
+}
+
+.whyChooseSection .owl-carousel .owl-nav button.owl-next,
+.whyChooseSection .owl-carousel .owl-nav button.owl-prev {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid #3F186A;
+}
+
+.whyChooseSection .owl-theme .owl-nav {
+    position: absolute;
+    bottom: -110px;
+    left: 0;
+    right: 0;
+    width: 150px;
+    margin: 0px auto;
+}
+
+.whyChooseSection .owl-theme .owl-nav span {
+    color: #3F186A;
+    font-size: 40px;
+    line-height: 25px;
+}
+
+.whyChooseSection .owl-carousel .owl-nav button.owl-next:hover,
+.whyChooseSection .owl-carousel .owl-nav button.owl-prev:hover {
+    background: #3F186A;
+}
+
+.whyChooseSection .owl-carousel .owl-nav button.owl-next:hover span,
+.whyChooseSection .owl-carousel .owl-nav button.owl-prev:hover span {
+    color: #fff;
+}
+
+.full {
+    width: 100%;
+    height: auto;
+}
+
+.full img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 40px;
+}
+
+.whyChooseSection {
+    width: 100%;
+    height: auto;
+    padding: 70px 0 60px;
+}
+
+.whyVedio {
+    width: 100%;
+    height: 250px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/*.whyVedio video
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}*/
+
+.whyVedio iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.know-more {
+    width: 100%;
+    height: auto;
+    margin: 30px 0 0 0;
+}
+
+.know-more a {
+    border: 2px solid #3F186A;
+    padding: 15px 20px 15px 0;
+    color: #101145;
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.know-more a span {
+    display: inline-block;
+    background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+    padding: 15px 15px;
+    margin: 0 10px 0 0;
+}
+
+.know-more a:hover {
+    background: #3F186A;
+    color: #fff;
+}
+
+.gallerySection {
+    width: 100%;
+    height: auto;
+    padding: 90px 0 80px;
+}
+
+.swiper {
+    position: relative;
+    width: 100%;
+    max-width: 1700px;
+    margin-inline: auto;
+}
+
+.swiper::before {
+    content: "";
+    position: absolute;
+    top: -44px;
+    left: -10%;
+    width: 120%;
+    height: 115px;
+    background: #fff;
+    border-radius: 100%;
+    z-index: 100;
+}
+
+.swiper::after {
+    content: "";
+    position: absolute;
+    bottom: -44px;
+    left: -10%;
+    width: 120%;
+    height: 115px;
+    background: #fff;
+    border-radius: 100%;
+    z-index: 1000;
+}
+
+.swiper-slide img {
+    width: 100%;
+}
+
+.gallerySection .swiper-button-next,
+.gallerySection .swiper-button-prev {
+    color: #000;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 32px 26px;
+    border-radius: 5px;
+    display: none;
+}
+
+footer {
+    background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+    width: 100%;
+    height: auto;
+    padding: 60px 0;
+}
+
+.footer-flx {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-flx>div {
+    color: #fff;
+    max-width: 400px;
+}
+
+.ft-address {
+    position: relative;
+    padding: 0 0 0 60px;
+    min-width: 300px;
+}
+
+.ft-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(59.05deg, #DDBFFF 0.39%, #EDDDFF 93.5%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.ft-dec h4,
+.ft-social h4 {
+    color: #fff;
+    font-size: 20px;
+    font-family: 'museo_sans700';
+}
+
+.ft-dec p {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.ft-dec p a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.ft-dec p a:hover {
+    color: #ccc;
+}
+
+.socialBox {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0 0 0;
+}
+
+.ft-sc {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(59.05deg, #DDBFFF 0.39%, #EDDDFF 93.5%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.ft-sc a {
+    display: block;
+}
+
+.ft-sc:hover {
+    background: linear-gradient(59.05deg, #EDDDFF 0.39%, #DDBFFF 93.5%);
+}
+
+/*** Thank you page css ***/
+
+.tankyou {
+    background: linear-gradient(89.72deg, #000E38 0.22%, #3F186A 52.52%);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.thank-text {
+    height: auto;
+    width: 100%;
+    text-align: center;
+}
+
+.thank-text h2 {
+    color: #fff;
+    font-size: 60px;
+    font-family: 'museo_sans900';
+}
+
+.thank-text h4 {
+    color: #fff;
+    font-size: 32px;
+    margin: 0 0 20px 0;
+}
+
+.thank-text h5 {
+    color: #fff;
+    font-size: 28px;
+}
+
+.social-link {
+    width: 100%;
+    height: auto;
+    margin: 0 0 20px 0;
+}
+
+.social-link a {
+    padding: 18px;
+    font-size: 30px;
+    width: 70px;
+    text-align: center;
+    text-decoration: none;
+    margin: 0px 2px;
+    border-radius: 50%;
+    color: red;
+    background: #fff;
+}
+
+.thank-text h6 {
+    color: #fff;
+    font-size: 24px;
+    margin: 0 0 0px 0;
+}
+
+.thank-text h6 a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.mob-frm {
+    display: none;
+}
+
+.attractionpic-mobile {
+    display: none;
+}
+
+.for-mob {
+    display: none;
+}
+
+.mobile-btn {
+    visibility: hidden;
+    height: 0;
+    overflow: hidden;
+}
+
+.ft-logo img {
+    max-width: 230px;
+    margin: -20px 0 0 0;
+}
+
+.last-footer {
+    width: 100%;
+    height: auto;
+    padding: 15px 10px;
+    text-align: center;
+    font-size: 16px;
+    color: #3F186A;
+    font-weight: 500;
+}
+
+.fixed .top-left img {
+    width: 100px;
+    top: -17px;
+}
+
+.fixed .top-right a span {
+    background: #FFCC81;
+    padding: 14px 15px;
+}
+
+.fixed .top-right a {
+    border: 2px solid #FFCC81;
+    color: #FFCC81;
+}
+
+.cnt {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.thankyou-banners {
+    background: url(../images/thankyoudesk.webp) no-repeat;
+    width: 100%;
+    height: auto;
+    background-size: cover;
+    padding: 100px 0;
+}
+
+.custom-button {
+    background: linear-gradient(180deg, #EE202D 0%, #88121A 100%);
+    color: #fff;
+    padding: 0.3rem 1rem;
+    border: none;
+    border-radius: 0.3rem;
+    font-weight: 800;
+}
+
+.verify-button {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    margin-top: 2.5rem;
+}
+
+.arrow-box {
+    background-color: #f5f5f5;
+    padding: 16px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow-box svg {
+    width: 18px;
+    height: 18px;
+    stroke: #5b2dac;
+}
+
+.text-box {
+    border: 1px solid #fff;
+    background-color: transparent;
+    color: #fff;
+    font-weight: bold;
+    padding: 12px 20px;
+    text-transform: uppercase;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    transition: background 0.3s ease;
+}
+
+.textColor {
+    font-weight: bold;
+    background: linear-gradient(180deg, #FFCC81 0%, #E9C79F 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.text-blue {
+    background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%);
+    font-weight: 600;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.textColor {
+    font-weight: bold;
+    background: linear-gradient(180deg, #FFCC81 0%, #E9C79F 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.fr-dec {
+    display: block;
+}
+
+.fr-mb {
+    display: none;
+}

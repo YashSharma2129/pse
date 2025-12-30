@@ -1,0 +1,612 @@
+@media only screen and (max-width: 1750px) {
+    .container-fluid {
+        max-width: 95%;
+    }
+    .frm {
+        max-width: 360px;
+    }
+    .banerBox1 h5 {
+        font-size: 20px;
+    }
+    .banerBox1 p {
+        font-size: 16px;
+    }
+    .appointmentInner h3 {
+        font-size: 42px;
+    }
+    .appointmentSection {
+        background-size: cover;
+    }
+    .banerBox {
+        width: 90%;
+    }
+}
+
+@media only screen and (max-width: 1550px) {
+    .banner-text h2 {
+        font-size: 46px;
+    }
+    .banner-text h1 {
+        font-size: 36px;
+    }
+    .banerBox {
+        width: 100%;
+        padding: 23px 24px;
+    }
+    .banerBox1 h5 {
+        font-size: 20px;
+    }
+    .frm {
+        max-width: 300px;
+    }
+    .banerBox1 p {
+        font-size: 16px;
+    }
+    .appointmentInner h3 {
+        font-size: 36px;
+    }
+    .appointmentInner h5 {
+        font-size: 28px;
+    }
+    .appointmentSection {
+        padding: 70px 0;
+        min-height: inherit;
+    }
+    .attractionInner {
+        padding: 0 0 0 0px;
+        max-width: 100%;
+    }
+    .gallerySection {
+        padding: 70px 0 80px;
+    }
+    .exhibitionInner h4 {
+        font-size: 20px;
+    }
+    .exhibitionInner p {
+        font-size: 16px;
+    }
+    .fr-dec {
+        display: none;
+    }
+    .fr-mb {
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 1300px) {
+    .why-text p {
+        font-size: 15px;
+    }
+    .why-text h5 {
+        font-size: 18px;
+    }
+    .btns ul li a {
+        font-size: 16px;
+    }
+    .appointmentInner h3 {
+        font-size: 32px;
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .banner .frm {
+        display: none;
+    }
+    .mob-frm {
+        display: block;
+    }
+    .mob-frm .frm {
+        max-width: 350px;
+        position: relative;
+        right: 0;
+        top: 0;
+        box-shadow: 0 10px 10px #ccc;
+        margin: 40px auto 10px;
+        background-color: rgb(51, 22, 92);
+    }
+    .banner-slide {
+        width: 57%;
+    }
+    .banner-text {
+        width: 42%;
+    }
+    .appointmentInner h3 {
+        font-size: 26px;
+    }
+    .btns ul {
+        gap: 5px;
+    }
+    .btns ul li a {
+        font-size: 14px;
+    }
+    .attractionInner h4 {
+        font-size: 36px;
+    }
+    .appointmentSection {
+        padding: 50px 0;
+        background-size: cover;
+    }
+    .ft-dec p {
+        font-size: 15px;
+    }
+    .ft-dec h4,
+    .ft-social h4 {
+        font-size: 18px;
+    }
+    .why-pic {
+        height: 350px;
+    }
+    .why-pic img {
+        object-fit: cover;
+    }
+    .attractionInner p {
+        font-size: 16px;
+    }
+    .exhibitionInner {
+        padding: 15px;
+    }
+    .exhibitionInner h4 {
+        font-size: 18px;
+    }
+    .exhibitionSection .owl-theme .owl-nav {
+        bottom: -89px;
+    }
+    .appointmentInner h5 {
+        font-size: 22px;
+    }
+    .btns>div {
+        padding: 10px 10px;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .appointmentInner h5 {
+        font-size: 20px;
+    }
+    .appointmentInner h3 {
+        font-size: 24px;
+    }
+    .heading h2 {
+        font-size: 42px;
+    }
+    .ft-logo {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    .footer-flx>div {
+        max-width: 48%;
+        width: 49%;
+    }
+    .exhibitionSection .owl-theme .owl-nav {
+        bottom: -72px;
+    }
+    .banner-text {
+        width: 50%;
+        padding: 105px 0 0 0;
+    }
+    .banner-slide {
+        width: 50%;
+    }
+    .attractionInner h4 {
+        font-size: 30px;
+    }
+    .appointmentInner h5 {
+        font-size: 20px;
+    }
+    .btns ul li a {
+        padding: 10px 10px;
+    }
+    .attractionInner p {
+        min-height: 50px;
+    }
+    .thankyou-banners h1 {
+        font-size: 30px;
+    }
+    .thankyou-banners h2 {
+        font-size: 24px;
+    }
+    .thankyou-banners {
+        padding: 130px 0 100px;
+    }
+    .frm h4 {
+        font-size: 24px;
+    }
+}
+
+@media only screen and (max-width: 881px) {
+    .footer-flx {
+        flex-wrap: wrap;
+    }
+    .footer-flx>div {
+        max-width: 48%;
+    }
+    .heading h2 {
+        font-size: 36px;
+    }
+    .why-flx {
+        flex-wrap: wrap;
+    }
+    .why-full {
+        width: 48%;
+    }
+    .appointmentInner h3 {
+        font-size: 22px;
+    }
+    .appointmentInner h5 {
+        font-size: 20px;
+    }
+    .banner-text h1 {
+        font-size: 31px;
+    }
+    .banner-text h2 {
+        font-size: 40px;
+    }
+    .banner-text h4 {
+        font-size: 24px;
+    }
+    .banerBox1 h5 {
+        font-size: 17px;
+    }
+    .banerBox {
+        padding: 20px 10px;
+    }
+    .banerBox1 p {
+        font-size: 14px;
+    }
+    .banner,
+    .banner-slide {
+        height: 530px;
+    }
+    .exhibitionSection .owl-carousel .owl-nav button.owl-next,
+    .exhibitionSection .owl-carousel .owl-nav button.owl-prev {
+        width: 50px;
+        height: 50px;
+    }
+    .whyChooseSection .owl-carousel .owl-nav button.owl-next,
+    .whyChooseSection .owl-carousel .owl-nav button.owl-prev {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 1px solid #3F186A;
+    }
+    .whyChooseSection .owl-theme .owl-nav span {
+        color: #3F186A;
+        font-size: 40px;
+        line-height: 25px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .banner-flx {
+        flex-direction: column-reverse;
+    }
+    .banner-slide {
+        width: 100%;
+    }
+    .banner-text {
+        width: 100%;
+        padding: 40px 0 0 0;
+        text-align: center;
+    }
+    .banner-slide {
+        height: 320px;
+    }
+    .mob-frm .frm {
+        margin: 120px auto 10px;
+    }
+    .banerBox {
+        max-width: 360px;
+        margin: 20px auto 0;
+    }
+    .attractionInner {
+        max-width: 100%;
+        text-align: center;
+    }
+    .exhibitionSection {
+        padding: 30px 0 0;
+    }
+    .attractionSection .heading {
+        display: block;
+    }
+    .attractionInner h4 {
+        display: none;
+    }
+    header {
+        padding: 17px 0;
+        height: 71px;
+    }
+    .banner {
+        margin: 0px 0 0 0;
+    }
+    .appointmentSection {
+        background: url(../images/schdule-bg-mobile.webp) no-repeat;
+        background-size: 100%;
+        min-height: 600px;
+    }
+    .appointmentInner {
+        width: 100%;
+        max-width: 100%;
+    }
+    .appointmentInner h5 {
+        font-size: 26px;
+    }
+    .appointmentInner h3 {
+        font-size: 40px;
+    }
+    .full img {
+        height: 100px;
+        margin-bottom: 40px;
+    }
+    .for-dec {
+        display: none;
+    }
+    .for-mob {
+        display: block;
+    }
+    .for-mob .owl-carousel .owl-nav button.owl-next,
+    .for-mob .owl-carousel .owl-nav button.owl-prev {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 1px solid #3F186A;
+    }
+    .for-mob .owl-theme .owl-nav span {
+        color: #3F186A;
+        font-size: 40px;
+        line-height: 25px;
+    }
+    .why-full {
+        width: 100%;
+    }
+    .exhibitionSection .for-mob .item {
+        display: flex;
+        gap: 10px;
+        margin: 0 0 20px 0;
+    }
+    .exhibitionSection .for-mob .owl-carousel .owl-nav button.owl-next,
+    .exhibitionSection .for-mob .owl-carousel .owl-nav button.owl-prev {
+        border: 1px solid #fff;
+    }
+    .exhibitionSection .for-mob .owl-theme .owl-nav span {
+        color: #fff;
+    }
+    .top-left img {
+        max-width: 120px;
+        top: -13px;
+    }
+    .fx-wrp {
+        display: block !important;
+        text-align: center;
+    }
+    .fx-wrp img {
+        max-height: 400px;
+    }
+    .fx-wrp .flx-1,
+    .fx-wrp .flx-2 {
+        justify-content: center;
+        align-items: center;
+    }
+    .fx-wrp .verify-button {
+        justify-content: center;
+    }
+    .awardSection {
+        padding: 30px 0;
+    }
+    .participatingSection .owl-carousel {
+        margin: 0px 0 20px;
+    }
+    .attraction-flx {
+        margin-bottom: 30px;
+    }
+    .row.mt-4.for-mob,
+    .row.mt-4 {
+        margin-top: 0px !important;
+    }
+    .attractionInner h5 {
+        font-size: 26px;
+    }
+    .banner {
+        height: 612px;
+    }
+    .schoolLogo img {
+        width: auto !important;
+        max-width: 100%;
+        max-height: 120px;
+    }
+}
+
+@media only screen and (max-width: 570px) {
+    .heading h2 {
+        font-size: 26px;
+    }
+    .exhibitionInner {
+        min-height: 280px;
+    }
+    .full img {
+        height: 80px;
+        margin-bottom: 40px;
+    }
+    .for-mob .owl-carousel .owl-nav button.owl-next,
+    .for-mob .owl-carousel .owl-nav button.owl-prev {
+        width: 40px;
+        height: 40px;
+    }
+    .award-flx {
+        flex-wrap: wrap;
+    }
+    .awardPic {
+        width: 45%;
+    }
+    .participatingSection {
+        padding: 0px 0 30px;
+    }
+    .eventSection {
+        height: 400px;
+    }
+    .exhibitionInner h4 {
+        font-size: 20px;
+    }
+    .exhibitionInner p {
+        font-size: 16px;
+    }
+    .exhibitionInner {
+        padding: 10px;
+    }
+    .banner {
+        background: url(../images/banner-bg-mobile.webp) no-repeat;
+        background-size: 100% 100%;
+    }
+    .banner-text {
+        padding: 30px 0 0 0;
+    }
+    .attractionpic {
+        display: none;
+    }
+    .attractionpic-mobile {
+        display: block;
+        text-align: center;
+    }
+    .footer-flx>div {
+        max-width: 100%;
+        width: 100%;
+    }
+    .banner-text h2 {
+        margin: 0 0 15px;
+    }
+    .banner-text h1 {
+        font-size: 31px;
+        margin: 0 0 0px 0;
+    }
+    .banerBox {
+        margin: 40px auto 0;
+        min-height: auto;
+    }
+    .whychooseSection,
+    .whyChooseSection {
+        padding: 30px 0;
+    }
+    .gallerySection {
+        padding: 120px 0 40px;
+    }
+    .line {
+        height: 44px;
+    }
+    .mobile-btn {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1;
+        visibility: visible;
+        height: auto;
+        text-align: center;
+    }
+    .mobile-btn .btn-1,
+    .mobile-btn .btn-2 {
+        width: 100%;
+        height: 60px;
+    }
+    .mobile-btn .btn-1 {
+        background: linear-gradient(270deg, #000E38 0%, #3F186A 100%);
+        border: none;
+    }
+    .mobile-btn .btn-2 {
+        background: linear-gradient(270deg, #FED185 0%, #C38F59 100%);
+        border: none;
+    }
+    .mobile-btn .btn-2 a {
+        color: #000;
+        text-align: center;
+    }
+    .mobile-btn .btn-2 a,
+    .mobile-btn .btn-1 a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        color: #fff;
+        font-size: 16px;
+        text-align: center;
+        text-transform: uppercase;
+        font-weight: 700;
+        text-decoration: none;
+    }
+    .appointmentInner h3 {
+        font-size: 22px;
+    }
+    .appointmentInner h5 {
+        font-size: 18px;
+    }
+    .appointmentSection {
+        background-size: cover;
+        min-height: 550px;
+    }
+    footer {
+        padding: 50px 0 50px;
+    }
+    .ft-logo img {
+        margin-left: -15px;
+    }
+    .top-right {
+        display: none;
+    }
+    .swiper::before {
+        top: -95px;
+        /* display: none; */
+    }
+    .swiper::after {
+        bottom: -95px;
+        /* display: none; */
+    }
+    .banner-text h4 {
+        font-size: 20px;
+    }
+    .banerBox::before {
+        height: 89%;
+        border: 1.33px dotted #00000021;
+    }
+    .last-footer {
+        margin: 0 0 50px 0;
+    }
+    .banerBox1 {
+        width: 48%;
+    }
+    .banerBox1 p {
+        font-size: 13px;
+    }
+    .banerBox1 h5 {
+        font-size: 16px;
+    }
+    .thankyou-banners h2 {
+        font-size: 19px;
+    }
+    .thankyou-banners .p-5 {
+        padding: 2rem 0 0 0 !important;
+    }
+    .ft-logo img {
+        max-width: 150px;
+    }
+    .banner {
+        height: 680px;
+    }
+    .mob-frm .frm {
+        margin: 60px auto 10px;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    .banerBox {
+        padding: 20px 12px;
+    }
+    .schoolLogo {
+        width: 100%;
+        height: 90px;
+    }
+    .banner-text h2 {
+        font-size: 32px;
+    }
+    .banner-text h1 {
+        font-size: 26px;
+    }
+}

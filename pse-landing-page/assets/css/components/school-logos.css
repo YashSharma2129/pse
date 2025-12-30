@@ -1,0 +1,92 @@
+.school-logos {
+    background-color: var(--color-white);
+    padding: var(--space-20) 0;
+    overflow: hidden;
+}
+
+.school-logos__track {
+    overflow: hidden;
+    padding: var(--space-6) 0;
+    position: relative;
+}
+
+.school-logos__row {
+    display: flex;
+    gap: var(--space-12);
+    width: fit-content;
+    will-change: transform;
+}
+
+.school-logos__row--ltr {
+    animation: scrollLTR 30s linear infinite;
+}
+
+.school-logos__row--rtl {
+    animation: scrollRTL 30s linear infinite;
+}
+
+.school-logos__track:hover .school-logos__row,
+.school-logos__track:focus-within .school-logos__row {
+    animation-play-state: paused;
+}
+
+.school-logos__item {
+    flex-shrink: 0;
+    width: 180px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4);
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-sm);
+}
+
+.school-logos__item:hover,
+.school-logos__item:focus-within {
+    transform: scale(1.05);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-primary-purple);
+    z-index: 2;
+}
+
+.school-logos__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: grayscale(20%);
+    transition: filter var(--transition-base);
+}
+
+.school-logos__item:hover img,
+.school-logos__item:focus-within img {
+    filter: grayscale(0%);
+}
+
+@media (min-width: 768px) {
+    .school-logos__item {
+        width: 220px;
+        height: 120px;
+        padding: var(--space-5);
+    }
+
+    .school-logos__row {
+        gap: var(--space-16);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .school-logos__row--ltr,
+    .school-logos__row--rtl {
+        animation: none;
+    }
+
+    .school-logos__row {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

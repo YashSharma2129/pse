@@ -1,0 +1,25 @@
+/* ==========================================
+   MAIN CSS - IMPORT ALL MODULES
+   ========================================== */
+
+/* Base Layer */
+@import url('base/variables.css');
+@import url('base/reset.css');
+@import url('base/typography.css');
+
+/* Layout Layer */
+@import url('layout/grid.css');
+@import url('layout/container.css');
+
+/* Components Layer */
+@import url('components/navigation.css');
+@import url('components/buttons.css');
+@import url('components/hero.css');
+@import url('components/school-logos.css');
+@import url('components/school-cards.css');
+@import url('components/exhibition.css');
+
+/* Utilities Layer */
+@import url('utilities/accessibility.css');
+@import url('utilities/animations.css');
+@import url('utilities/responsive.css');
